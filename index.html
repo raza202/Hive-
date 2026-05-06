@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NorthThread UK</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <h1>NorthThread</h1>
+      <button id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+    <div class="hero-content">
+      <p class="tag">Designed in London. Worn Everywhere.</p>
+      <h2>Statement Tees for Everyday Legends</h2>
+      <p>Discover UK-inspired streetwear shirts with premium cotton, sharp cuts, and bold prints.</p>
+      <a href="#catalog" class="cta">Shop Drop 01</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="catalog" class="catalog"></section>
+
+    <section class="customizer">
+      <h3>Build Your Tee</h3>
+      <p>Pick your vibe and preview your style card instantly.</p>
+      <div class="controls">
+        <label>Fit
+          <select id="fit">
+            <option>Oversized</option>
+            <option>Relaxed</option>
+            <option>Regular</option>
+          </select>
+        </label>
+        <label>Color
+          <select id="color">
+            <option>Jet Black</option>
+            <option>Cloud White</option>
+            <option>Sage Green</option>
+          </select>
+        </label>
+        <label>Print
+          <select id="print">
+            <option>Minimal Logo</option>
+            <option>Back Graphic</option>
+            <option>Typographic</option>
+          </select>
+        </label>
+      </div>
+      <div id="preview" class="preview"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 NorthThread UK • Free shipping across the UK on orders over £45</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
